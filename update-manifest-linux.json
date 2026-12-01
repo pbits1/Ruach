@@ -1,7 +1,7 @@
 {
-  "version": "1.2",
-  "buildNumber": 3,
-  "releaseDate": "2026-11-23",
+  "version": "1.3",
+  "buildNumber": 4,
+  "releaseDate": "2026-12-01",
   "downloadUrl": "https://github.com/pbits1/Ruach/releases/latest/download/Ruach.deb",
   "changelog": [
     "High-speed local streaming across Android, Linux, and Windows",
@@ -11,7 +11,7 @@
     "General performance and reliability improvements"
   ],
   "minimumVersion": "1.0",
-  "fileSha256": "614e304e2bba8ef447041ee4808ecf37466b6a350fcdb440a9f88ede663919f4",
-  "manifestSignature": "/9SDX5UxYMRIC8HCTayXhvGeNOKBuFI5PsqfT6GP/ZPYZgQVQvb061pZ9IfiYCkwcYQGSwlldq0vcJ5svzMjCA==",
+  "fileSha256": "612294e0926254289038282856fa994e3bb8aa0ddc5127ebf3dccf87cc42905c",
+  "manifestSignature": "fHwrxZwpEAJ7OHyobEcmQOcGFI1hYOoRrfkvEhe+ZoOqG6xZm6BIj028Z9LtpsmXg9qlL7FUmDuQ0JADyG+IDA==",
   "platform": "linux"
 }
