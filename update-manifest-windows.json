@@ -1,7 +1,7 @@
 {
-  "version": "1.2",
-  "buildNumber": 3,
-  "releaseDate": "2026-11-23",
+  "version": "1.3",
+  "buildNumber": 4,
+  "releaseDate": "2026-12-01",
   "downloadUrl": "https://github.com/pbits1/Ruach/releases/latest/download/Ruach.msi",
   "changelog": [
     "High-speed local streaming across Android, Linux, and Windows",
@@ -11,7 +11,7 @@
     "General performance and reliability improvements"
   ],
   "minimumVersion": "1.0",
-  "fileSha256": "a8ab00686a67f7fb3fb836dcd6f0ebd9de9a170f785599a11572e43186615483",
-  "manifestSignature": "KkOIpz/hWA2zgXpXPNfD45jJ8BVrYaCaXmczlgCtY0j/dtd3qWlfZHSqz7vHLNSB+G9/+VA9ppN+e520bn52DA==",
+  "fileSha256": "75bfcd9be09dcbbb9cce37f536294acf4e652ea5efdf018da49701b90ddce3fe",
+  "manifestSignature": "sByRGmKfmEfI5X80F6Cb5jModYW9c/wOCxg5FaY/N3TbVKmlncDYl7Fqw5Nv2eoZj6m069MFe47RA42/0b9AAA==",
   "platform": "windows"
 }
